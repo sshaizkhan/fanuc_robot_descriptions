@@ -1,0 +1,38 @@
+# From fanuc_cr35ia_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -2.967000
+    max_position: 2.967000
+    has_velocity_limits: true
+    max_velocity: 3.1415
+  joint_2:
+    has_position_limits: true
+    min_position: -0.785300
+    max_position: 2.094300
+    has_velocity_limits: true
+    max_velocity: 3.1415
+  joint_3:
+    has_position_limits: true
+    min_position: -2.145000
+    max_position: 2.356100
+    has_velocity_limits: true
+    max_velocity: 3.4906
+  joint_4:
+    has_position_limits: true
+    min_position: -3.490600
+    max_position: 3.490600
+    has_velocity_limits: true
+    max_velocity: 6.1086
+  joint_5:
+    has_position_limits: true
+    min_position: -1.919800
+    max_position: 1.919800
+    has_velocity_limits: true
+    max_velocity: 6.1086
+  joint_6:
+    has_position_limits: true
+    min_position: -7.853900
+    max_position: 7.853900
+    has_velocity_limits: true
+    max_velocity: 6.9813

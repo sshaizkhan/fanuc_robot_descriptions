@@ -1,0 +1,38 @@
+# From fanuc_m10ia_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -2.967000
+    max_position: 2.967000
+    has_velocity_limits: true
+    max_velocity: 4.0100
+  joint_2:
+    has_position_limits: true
+    min_position: -1.570000
+    max_position: 2.790000
+    has_velocity_limits: true
+    max_velocity: 3.9300
+  joint_3:
+    has_position_limits: true
+    min_position: -3.140000
+    max_position: 4.660000
+    has_velocity_limits: true
+    max_velocity: 4.0100
+  joint_4:
+    has_position_limits: true
+    min_position: -3.310000
+    max_position: 3.310000
+    has_velocity_limits: true
+    max_velocity: 7.5000
+  joint_5:
+    has_position_limits: true
+    min_position: -3.310000
+    max_position: 3.310000
+    has_velocity_limits: true
+    max_velocity: 7.5000
+  joint_6:
+    has_position_limits: true
+    min_position: -6.280000
+    max_position: 6.280000
+    has_velocity_limits: true
+    max_velocity: 11.0000

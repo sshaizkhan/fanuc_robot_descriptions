@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="m_430ia_2p">
+  <xacro:arg name="prefix" default=""/>
+  <xacro:include filename="$(find fanuc_robot_descriptions)/urdf/m_430ia_2p_macro.xacro"/>
+  <link name="world"/>
+  <xacro:m_430ia_2p prefix="$(arg prefix)" parent="world">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:m_430ia_2p>
+</robot>
