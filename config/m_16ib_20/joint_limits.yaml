@@ -1,0 +1,38 @@
+# From fanuc_m16ib_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -2.967100
+    max_position: 2.967100
+    has_velocity_limits: true
+    max_velocity: 2.8798
+  joint_2:
+    has_position_limits: true
+    min_position: -1.570800
+    max_position: 2.792500
+    has_velocity_limits: true
+    max_velocity: 2.8798
+  joint_3:
+    has_position_limits: true
+    min_position: -2.967100
+    max_position: 5.061500
+    has_velocity_limits: true
+    max_velocity: 3.0543
+  joint_4:
+    has_position_limits: true
+    min_position: -3.490700
+    max_position: 3.490700
+    has_velocity_limits: true
+    max_velocity: 6.1087
+  joint_5:
+    has_position_limits: true
+    min_position: -2.443500
+    max_position: 2.443500
+    has_velocity_limits: true
+    max_velocity: 5.9341
+  joint_6:
+    has_position_limits: true
+    min_position: -7.854000
+    max_position: 7.854000
+    has_velocity_limits: true
+    max_velocity: 9.0757

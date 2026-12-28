@@ -1,0 +1,38 @@
+# From fanuc_lrmate200id_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -2.967060
+    max_position: 2.967060
+    has_velocity_limits: true
+    max_velocity: 8.0285
+  joint_2:
+    has_position_limits: true
+    min_position: -1.919862
+    max_position: 2.094395
+    has_velocity_limits: true
+    max_velocity: 8.0285
+  joint_3:
+    has_position_limits: true
+    min_position: -1.204277
+    max_position: 3.577925
+    has_velocity_limits: true
+    max_velocity: 9.0757
+  joint_4:
+    has_position_limits: true
+    min_position: -3.316126
+    max_position: 3.316126
+    has_velocity_limits: true
+    max_velocity: 9.7738
+  joint_5:
+    has_position_limits: true
+    min_position: -2.059489
+    max_position: 2.059489
+    has_velocity_limits: true
+    max_velocity: 9.7738
+  joint_6:
+    has_position_limits: true
+    min_position: -6.283185
+    max_position: 6.283185
+    has_velocity_limits: true
+    max_velocity: 15.7080

@@ -1,0 +1,38 @@
+# From fanuc_m900ib_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.141500
+    max_position: 3.141500
+    has_velocity_limits: true
+    max_velocity: 1.3962
+  joint_2:
+    has_position_limits: true
+    min_position: -1.117000
+    max_position: 1.570700
+    has_velocity_limits: true
+    max_velocity: 1.3962
+  joint_3:
+    has_position_limits: true
+    min_position: -2.268900
+    max_position: 0.523500
+    has_velocity_limits: true
+    max_velocity: 1.3962
+  joint_4:
+    has_position_limits: true
+    min_position: -6.283100
+    max_position: 6.283100
+    has_velocity_limits: true
+    max_velocity: 1.7453
+  joint_5:
+    has_position_limits: true
+    min_position: -2.129300
+    max_position: 2.129300
+    has_velocity_limits: true
+    max_velocity: 1.7453
+  joint_6:
+    has_position_limits: true
+    min_position: -6.283100
+    max_position: 6.283100
+    has_velocity_limits: true
+    max_velocity: 2.7925

@@ -1,0 +1,38 @@
+# From fanuc_m430ia_support (radians, rad/s)
+joint_limits:
+  joint_1:
+    has_position_limits: true
+    min_position: -3.140000
+    max_position: 3.140000
+    has_velocity_limits: true
+    max_velocity: 5.2400
+  joint_2:
+    has_position_limits: true
+    min_position: -2.010000
+    max_position: 2.010000
+    has_velocity_limits: true
+    max_velocity: 5.5900
+  joint_3:
+    has_position_limits: true
+    min_position: -3.490000
+    max_position: 3.490000
+    has_velocity_limits: true
+    max_velocity: 5.9300
+  joint_4:
+    has_position_limits: true
+    min_position: -3.320000
+    max_position: 3.320000
+    has_velocity_limits: true
+    max_velocity: 5.2400
+  joint_5:
+    has_position_limits: true
+    min_position: -2.620000
+    max_position: 2.620000
+    has_velocity_limits: true
+    max_velocity: 5.2400
+  joint_6:
+    has_position_limits: true
+    min_position: -4.710000
+    max_position: 4.710000
+    has_velocity_limits: true
+    max_velocity: 12.5700
